@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /comprar/
+
+Sitemap: https://kipulabs.github.io/sitemap-index.xml
